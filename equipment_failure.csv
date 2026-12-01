@@ -1,0 +1,14 @@
+
+Equipment_ID,Equipment_Name,Department,Installation_Date,Failure_Date,Failure_Type,Maintenance_Type,Downtime_Hours,Repair_Cost_INR,Status
+EQ001,Ventilator,ICU,2023-01-15,2026-01-10,Sensor,Corrective,5,3500,Operational
+EQ002,ECG Machine,Cardiology,2022-06-20,2026-01-12,Electrical,Corrective,3,1500,Operational
+EQ003,Infusion Pump,ICU,2024-02-10,2026-01-14,Mechanical,Corrective,7,2200,Under Repair
+EQ004,Patient Monitor,Emergency,2023-08-05,2026-01-15,Display,Preventive,2,1200,Operational
+EQ005,Ultrasound,Radiology,2022-04-18,2026-01-18,Software,Corrective,4,4500,Operational
+EQ006,Ventilator,ICU,2023-01-15,2026-01-20,Sensor,Corrective,6,3800,Operational
+EQ007,Defibrillator,Emergency,2021-11-10,2026-01-22,Electrical,Preventive,3,2000,Operational
+EQ008,Infusion Pump,icu,2024-02-10,2026-01-25,Mechanical,Corrective,-2,2200,Operational
+EQ009,ECG Machine,Cardiology,2022-06-20,2026-01-28,Electrical,Corrective,3,,Operational
+EQ010,Patient Monitor,Emergency,2023-08-05,2026-02-02,Display,Corrective,5,1800,Operational
+EQ011,Ventilator,ICU,2023-01-15,2026-02-05,Sensor,Corrective,5,3500,Operational
+EQ011,Ventilator,ICU,2023-01-15,2026-02-05,Sensor,Corrective,5,3500,Operational
